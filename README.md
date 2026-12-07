@@ -1,5 +1,9 @@
 # SFR member logo wall and member galaxy
 
+> **Retired on 7 December 2026.** The member list now lives on the SFR hub:
+> https://hub.swissfoodresearch.ch/de/members/ (built from the same member records). The weekly job is
+> switched off; both pages below stay online as last built until the old website is retired.
+
 Two views of the members of Swiss Food Research:
 
 - **Logo wall**: https://foodinnovation.github.io/member-logo-wall/ (code in `build/`)
